@@ -9,6 +9,5 @@ Il progetto affronta la pianificazione delle consegne di merci deperibili su pi√
 - un **modello matematico esatto** (MILP), risolto con IBM CPLEX;
 - un'**euristica in tre fasi** che trova soluzioni di buona qualit√† in pochi millisecondi, anche dove il solutore esatto non arriva.
 
-![Rotte trovate dall'euristica sull'istanza da 20 clienti](img/rotte_test4_euristica.png)
 
 *Rotte trovate dall'euristica sull'istanza da 20 clienti (2 veicoli, 2 giornate): in pochi millisecondi, dove CPLEX esaurisce la memoria.*
